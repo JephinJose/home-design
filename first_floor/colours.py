@@ -1,0 +1,3 @@
+"""Colours of the ground floor furniture, read off the owner's photos by eye: name = ((red, green, blue), how dull 0 to 1). Used by the page and by the Blender files."""
+MAT = dict(cream=((214, 196, 156), .8), curtain=((128, 116, 98), .9), lace=((226, 220, 204), .9), quartz=((238, 236, 230), .15), panel=((190, 200, 198), .15), oak=((126, 70, 36), .4), walnut=((66, 36, 26), .35), mahogany=((98, 42, 26), .35), ivory=((228, 222, 204), .5),
+           bedsheet=((62, 80, 112), .9), linen=((232, 229, 220), .9))      # bedsheet = plain muted navy on all beds, after the dark blue trim of the house (owner's wish)

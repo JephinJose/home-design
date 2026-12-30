@@ -1,0 +1,20 @@
+__pycache__/
+.venv/
+.DS_Store
+*.blend1
+checks/out/
+drawings/_p*.pdf
+# The document photos and permit form show personal details (phone, address, permit numbers).
+# Remove this line only if the repository is private.
+photos/
+
+# This repository is public. These hold a phone number, address, permit numbers,
+# or the names of the roads by the plot.
+/drawings/
+/docs/HISTORY.md
+/blender/
+/model/site_model.py
+/model/site_geometry.json
+
+# Older versions kept on the computer only
+/first_floor/before_phases/
